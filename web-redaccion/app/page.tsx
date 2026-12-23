@@ -83,6 +83,7 @@ export default function Home() {
         <nav className="nav">
           <a href="#inicio">Inicio</a>
           <a href="#servicios">Servicios</a>
+          <a href="#packs">Packs SEO</a>
           <a href="#portfolio">Portfolio</a>
           <a href="#blog">Blog</a>
           <a href="#sobre-mi">Sobre Redactiva</a>
@@ -146,7 +147,138 @@ export default function Home() {
           ))}
         </div>
       </section>
+<section className="services" id="packs">
+  <div className="sectionHeading">
+    <p className="eyebrow">Packs de artículos SEO</p>
+    <h2>Contenido profesional cada semana</h2>
+    <p>
+      Soluciones de redacción recurrente para medios digitales,
+      agencias, empresas y blogs.
+    </p>
+  </div>
 
+  <div
+    style={{
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
+      gap: "24px"
+    }}
+  >
+    {[
+      {
+        name: "Pack Esencial",
+        price: "75 €",
+        volume: "5 artículos semanales",
+        text: "Para blogs, pequeñas empresas y proyectos que necesitan publicar con regularidad."
+      },
+      {
+        name: "Pack Profesional",
+        price: "300 €",
+        volume: "20 artículos semanales",
+        text: "Para agencias, medios digitales y empresas con una producción de contenido constante."
+      },
+      {
+        name: "Pack Editorial",
+        price: "450 €",
+        volume: "30 artículos semanales",
+        text: "Para medios y proyectos digitales con un elevado volumen de publicación."
+      },
+      {
+        name: "Pack a medida",
+        price: "Consultar",
+        volume: "Volumen personalizado",
+        text: "Adaptamos las tarifas, la frecuencia y las entregas a las necesidades de tu proyecto."
+      }
+    ].map((pack) => (
+      <article
+        className="serviceCard"
+        key={pack.name}
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          gap: "16px"
+        }}
+      >
+        <h3>{pack.name}</h3>
+
+        <p
+          style={{
+            fontSize: "36px",
+            fontWeight: 700,
+            color: "#142d44"
+          }}
+        >
+          {pack.price}
+        </p>
+
+        <p>
+          {pack.price === "Consultar"
+            ? "Presupuesto personalizado"
+            : "Por semana"}
+        </p>
+
+        <strong>{pack.volume}</strong>
+
+        <p>{pack.text}</p>
+
+        <a
+          className="button buttonDark"
+          href="#formulario"
+          style={{ marginTop: "auto" }}
+        >
+          Solicitar presupuesto
+        </a>
+      </article>
+    ))}
+  </div>
+
+  <div
+    style={{
+      marginTop: "40px",
+      padding: "30px",
+      background: "#ffffff",
+      borderRadius: "12px"
+    }}
+  >
+    <h3>¿Qué incluyen nuestros packs?</h3>
+
+    <ul
+      style={{
+        lineHeight: 2,
+        paddingLeft: "22px",
+        marginTop: "16px"
+      }}
+    >
+      <li>Artículos de 600 a 800 palabras.</li>
+      <li>Documentación y redacción original.</li>
+      <li>Titular y estructura optimizados para SEO.</li>
+      <li>Subtítulos H2, H3 y metadescripción.</li>
+      <li>Adaptación a la línea editorial del cliente.</li>
+      <li>Una ronda de correcciones.</li>
+      <li>Entregas semanales programadas.</li>
+    </ul>
+
+    <h3 style={{ marginTop: "25px" }}>
+      ¿Necesitas otro volumen de contenidos?
+    </h3>
+
+    <p style={{ marginTop: "12px", lineHeight: 1.8 }}>
+      Las tarifas son orientativas. Ofrecemos presupuestos
+      personalizados en función del volumen, la temática,
+      la frecuencia de entrega y la duración de la
+      colaboración. Los servicios adicionales y los
+      impuestos aplicables se detallarán en el presupuesto.
+    </p>
+
+    <a
+      className="button buttonCoral"
+      href="#formulario"
+      style={{ marginTop: "20px" }}
+    >
+      Solicitar una propuesta personalizada
+    </a>
+  </div>
+</section>
       <section className="strategy" id="sobre-mi">
         <div>
           <p className="eyebrow">Sobre Redactiva</p>
