@@ -84,6 +84,7 @@ export default function Home() {
           <a href="#inicio">Inicio</a>
           <a href="#servicios">Servicios</a>
           <a href="#portfolio">Portfolio</a>
+          <a href="#blog">Blog</a>
           <a href="#sobre-mi">Sobre Redactiva</a>
           <a href="#formulario">Contacto</a>
         </nav>
@@ -274,7 +275,86 @@ href={article.url}                target="_blank"
           ))}
         </div>
       </section>
+<section className="services" id="blog">
+  <div className="sectionHeading">
+    <p className="eyebrow">Blog</p>
+    <h2>Contenidos de nuestra redacción</h2>
+    <p>
+      Una selección de artículos originales sobre
+      diferentes sectores y temáticas.
+    </p>
+  </div>
 
+  <div
+    style={{
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+      gap: "24px"
+    }}
+  >
+    {[
+      {
+        category: "Vivienda e inmobiliaria",
+        title: "Qué es el certificado energético de una vivienda y cuándo es obligatorio",
+        image: "/certificado-energetico.png",
+        url: "/blog/certificado-energetico-vivienda"
+      },
+      {
+        category: "Hogar y jardinería",
+        title: "Cómo elegir las mejores plantas para un balcón con poco sol",
+        image: "/plantas-balcon.png",
+        url: "/blog/plantas-balcon-poco-sol"
+      },
+      {
+        category: "Comercio electrónico",
+        title: "Cómo reducir las devoluciones en una tienda online",
+        image: "/devoluciones-tienda.png",
+        url: "/blog/reducir-devoluciones-tienda-online"
+      }
+    ].map((article) => (
+      <article
+        className="serviceCard"
+        key={article.url}
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          gap: "16px"
+        }}
+      >
+        <a href={article.url}>
+          <img
+            src={article.image}
+            alt={article.title}
+            loading="lazy"
+            style={{
+              width: "100%",
+              aspectRatio: "16 / 9",
+              objectFit: "cover",
+              borderRadius: "8px"
+            }}
+          />
+        </a>
+
+        <p className="eyebrow">
+          {article.category}
+        </p>
+
+        <h3>{article.title}</h3>
+
+        <a
+          href={article.url}
+          style={{
+            marginTop: "auto",
+            color: "#142d44",
+            fontWeight: 600
+          }}
+        >
+          Leer artículo completo →
+        </a>
+      </article>
+    ))}
+  </div>
+</section>
       <section className="cta">
         <div>
           <p className="ctaSmall">¿Tienes un proyecto?</p>
