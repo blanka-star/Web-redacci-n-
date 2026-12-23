@@ -1,23 +1,45 @@
+
 const services = [
   {
-    title: "Artículos SEO",
-    text: "Contenido optimizado para atraer tráfico cualificado y mejorar tu posicionamiento.",
+    title: "Redacción para medios digitales",
+    text: "Artículos de actualidad, información de servicio y contenidos especializados adaptados a las necesidades de cada medio.",
   },
   {
-    title: "Textos para páginas web",
-    text: "Textos claros, persuasivos y alineados con tu marca para convertir visitantes en clientes.",
+    title: "Artículos SEO para blogs",
+    text: "Contenidos originales, documentados y optimizados para buscadores, adaptados a tu público objetivo.",
   },
   {
-    title: "Fichas de producto",
-    text: "Descripciones que informan, destacan beneficios y ayudan a vender mejor.",
+    title: "Producción editorial recurrente",
+    text: "Packs de artículos con entregas periódicas para medios, agencias y empresas que necesitan publicar contenido de forma continua.",
   },
   {
-    title: "Revisión y mejora de textos",
-    text: "Corrijo, optimizo y mejoro tus textos para que comuniquen con más claridad.",
+    title: "Textos web y fichas de producto",
+    text: "Contenidos claros y naturales para páginas corporativas, tiendas online y proyectos digitales.",
   },
   {
-    title: "Contenidos para marcas y negocios",
-    text: "Contenido estratégico para blogs, newsletters, redes sociales y otros canales.",
+    title: "Actualización y revisión de contenidos",
+    text: "Revisión, ampliación y optimización de artículos y textos ya publicados.",
+  },
+];
+
+const portfolio = [
+  {
+    category: "Decoración y lifestyle",
+    title: "Cómo crear una zona chill out para el jardín, terraza, patio o balcón",
+    medium: "Tendenzias",
+    url: "https://tendenzias.com/hogar/como-crear-una-zona-chill-out-para-jardin-terraza-patio-balcon/",
+  },
+  {
+    category: "Moda y consumo",
+    title: "Catálogo de Zara para mujer",
+    medium: "Tendenzias",
+    url: "https://tendenzias.com/moda/catalogo-zara-mujer/",
+  },
+  {
+    category: "Hogar",
+    title: "Cómo decorar un baño sin taladrar",
+    medium: "Tendenzias",
+    url: "https://tendenzias.com/lifestyle/decorar-un-bano-sin-taladrar/",
   },
 ];
 
@@ -37,7 +59,8 @@ export default function Home() {
         <nav className="nav">
           <a href="#inicio">Inicio</a>
           <a href="#servicios">Servicios</a>
-          <a href="#sobre-mi">Sobre nosotros</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#sobre-mi">Sobre mí</a>
           <a href="#formulario">Contacto</a>
         </nav>
 
@@ -48,26 +71,27 @@ export default function Home() {
 
       <section className="hero" id="inicio">
         <div className="heroContent">
-          <p className="eyebrow">Redacción profesional · SEO · Contenidos</p>
+          <p className="eyebrow">
+            Redacción profesional · SEO · Desde 2007
+          </p>
 
           <h1>
-            Redacción digital que
-            <br />
-            posiciona, conecta y convierte.
+            Contenidos de calidad para medios digitales, agencias y empresas.
           </h1>
 
           <p className="heroText">
-            Artículos SEO, textos web, fichas de producto y contenidos
-            profesionales adaptados a tu marca.
+            Artículos SEO, contenidos de actualidad y redacción especializada.
+            Experiencia editorial, rigor periodístico y entregas adaptadas
+            a las necesidades de tu proyecto.
           </p>
 
           <div className="heroButtons">
-            <a className="button buttonDark" href="#servicios">
-              Ver servicios
+            <a className="button buttonDark" href="#formulario">
+              Solicitar presupuesto
             </a>
 
-            <a className="button buttonOutline" href="#formulario">
-              Contactar
+            <a className="button buttonOutline" href="#portfolio">
+              Ver trabajos publicados
             </a>
           </div>
         </div>
@@ -84,7 +108,7 @@ export default function Home() {
       <section className="services" id="servicios">
         <div className="sectionHeading">
           <p className="eyebrow">Servicios</p>
-          <h2>Textos pensados para conseguir resultados</h2>
+          <h2>Soluciones de redacción para tu proyecto</h2>
         </div>
 
         <div className="serviceGrid">
@@ -100,19 +124,32 @@ export default function Home() {
 
       <section className="strategy" id="sobre-mi">
         <div>
-          <p className="eyebrow">Sobre Redactiva</p>
-          <h2>Contenido profesional con estrategia</h2>
+          <p className="eyebrow">Sobre mí</p>
+          <h2>Soy Blanca Espada, redactora profesional</h2>
 
           <p>
-            En Redactiva creamos contenidos que no solo suenan bien. Cada texto
-            responde a un objetivo: comunicar con claridad, construir confianza
-            y generar resultados.
+            Desde 2007 me dedico a la redacción de contenidos para blogs,
+            páginas web y medios digitales. A lo largo de mi trayectoria
+            profesional he trabajado en temáticas tan diversas como moda,
+            consumo, tecnología, formación, medio ambiente y actualidad.
           </p>
 
           <p>
-            Trabajamos para entender la marca, la audiencia y sus objetivos, y
-            convertir todo eso en textos útiles, naturales y preparados para
-            funcionar en internet.
+            Licenciada en Audiovisuales y con formación en redacción
+            periodística, cuento con experiencia en documentación,
+            optimización SEO, WordPress y edición de contenidos digitales.
+          </p>
+
+          <p>
+            Con Redactiva ofrezco un servicio de redacción independiente
+            para empresas, agencias y medios que necesitan contenidos
+            originales, bien documentados y adaptados a sus lectores.
+          </p>
+
+          <p>
+            Trabajo tanto a partir de un briefing como de forma autónoma,
+            investigando cada tema y adaptando la redacción al estilo
+            editorial de cada proyecto.
           </p>
         </div>
 
@@ -130,13 +167,57 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="services" id="portfolio">
+        <div className="sectionHeading">
+          <p className="eyebrow">Portfolio</p>
+          <h2>Una selección de mis trabajos publicados</h2>
+          <p>
+            Artículos de diferentes temáticas que forman parte de
+            mi trayectoria como redactora digital.
+          </p>
+        </div>
+
+        <div
+          className="serviceGrid"
+          style={{
+            gridTemplateColumns:
+              "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
+          }}
+        >
+          {portfolio.map((article) => (
+            <article className="serviceCard" key={article.url}>
+              <p className="eyebrow">{article.category}</p>
+
+              <h3>{article.title}</h3>
+
+              <p>Publicado en {article.medium}</p>
+
+              <a
+                href={article.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: "inline-block",
+                  marginTop: "20px",
+                  fontWeight: 600,
+                  color: "#142d44",
+                }}
+              >
+                Leer artículo →
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section className="cta">
         <div>
           <p className="ctaSmall">¿Tienes un proyecto?</p>
-          <h2>¿Hablamos sobre lo que necesitas?</h2>
+          <h2>Hablemos de tus próximos contenidos</h2>
           <p>
-            Cuéntame qué contenido buscas y prepararemos una propuesta adaptada
-            a tu proyecto.
+            Tanto si necesitas un artículo puntual como una colaboración
+            editorial recurrente, prepararé una propuesta adaptada a tu
+            proyecto.
           </p>
         </div>
 
@@ -201,10 +282,11 @@ export default function Home() {
 
               <select id="service" name="service">
                 <option>Artículos SEO</option>
-                <option>Textos para página web</option>
+                <option>Redacción para medios digitales</option>
+                <option>Packs de artículos semanales</option>
+                <option>Textos para páginas web</option>
                 <option>Fichas de producto</option>
-                <option>Revisión y mejora de textos</option>
-                <option>Contenido recurrente</option>
+                <option>Revisión y actualización de contenidos</option>
                 <option>Otro</option>
               </select>
             </div>
@@ -229,7 +311,7 @@ export default function Home() {
               id="message"
               name="message"
               rows={7}
-              placeholder="Qué necesitas, qué tipo de negocio tienes, plazos, objetivos..."
+              placeholder="Temática, número de artículos, extensión, frecuencia de publicación, plazos..."
               required
             />
           </div>
@@ -243,9 +325,11 @@ export default function Home() {
       <footer className="footer">
         <div className="logo">REDACTIVA</div>
 
-        <p>Redacción digital, SEO y contenidos profesionales.</p>
+        <p>Redacción profesional, SEO y contenidos digitales.</p>
 
-        <p>blancaebarba77@gmail.com</p>
+        <a href="mailto:blancaebarba77@gmail.com">
+          blancaebarba77@gmail.com
+        </a>
       </footer>
     </main>
   );
