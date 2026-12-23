@@ -22,7 +22,6 @@ const services = [
   },
 ];
 
-const portfolio = [
  const portfolio = [
   {
     category: "Belleza",
