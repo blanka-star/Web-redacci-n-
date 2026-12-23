@@ -23,41 +23,48 @@ const services = [
 ];
 
 const portfolio = [
+ const portfolio = [
   {
     category: "Belleza",
     title: "Ventajas e inconvenientes de los champús sin sulfatos",
     medium: "Tendenzias",
     image: "/01-tendenzias.png",
+    url: "https://tendenzias.com/belleza/champu-sin-sulfatos-ventajas-e-inconvenientes/",
   },
   {
     category: "Medio ambiente y energía",
     title: "¿Qué tipo de gasolina contamina menos?",
-    medium: "",
+    medium: "El Blog Verde",
     image: "/02-combustible.png",
+    url: "https://elblogverde.com/descubriendo-el-combustible-del-futuro-que-tipo-de-gasolina-contamina-menos/",
   },
   {
     category: "Economía y pensiones",
     title: "El sistema de pensiones y su sostenibilidad",
     medium: "OKDIARIO",
     image: "/03-pensiones.png",
+    url: "https://okdiario.com/economia/santiago-nino-becerra-economista-sistema-pensiones-no-sostenible-no-esta-recaudando-lo-que-tiene-que-recaudar-pagarlas-21452350",
   },
   {
     category: "Consumo y distribución",
     title: "La expansión de los supermercados Action en España",
     medium: "OKDIARIO",
     image: "/04-consumo.png",
+    url: "https://okdiario.com/economia/consumo/llegado-reventar-lidl-carrefour-supermercado-holandes-que-esta-expandiendo-espana-tiene-ofertas-nunca-vistas-21406541",
   },
   {
     category: "Salud y nutrición",
     title: "Cinco tipos de arroz y diabetes",
     medium: "Metabolic",
     image: "/05-metabolic.png",
+    url: "https://okdiario.com/metabolic/dietetica/si-tienes-diabetes-estos-5-tipos-de-arroz-son-mejores-que-el-blanco-12775872/",
   },
   {
     category: "Historia y cultura",
     title: "El misterio de la desaparición de Agatha Christie",
     medium: "SobreHistoria",
     image: "/06-sobrehistoria.png",
+    url: "https://sobrehistoria.com/el-misterio-de-la-desaparicion-de-agatha-christie-que-ocurrio-esos-dias/",
   },
 ];
 
@@ -254,8 +261,7 @@ export default function Home() {
               {article.medium && <p>{article.medium}</p>}
 
               <a
-                href={article.image}
-                target="_blank"
+href={article.url}                target="_blank"
                 rel="noopener noreferrer"
                 style={{
                   marginTop: "auto",
@@ -263,7 +269,7 @@ export default function Home() {
                   fontWeight: 600,
                 }}
               >
-                Ver captura completa →
+                Leer artículo completo →
               </a>
             </article>
           ))}
